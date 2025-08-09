@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COUNTRYAPI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    };
+  </script>
+</head>
+<body class="bg-gray-50 text-black dark:bg-gray-900 dark:text-white transition-colors duration-300">
+
+  <section>
+      <div class="flex justify-between items-center p-8 w-full shadow-md bg-white dark:bg-gray-800">
+          <h2 class="text-lg font-semibold">Where in the world?</h2>
+          <div class="flex items-center gap-2 cursor-pointer" onclick="toggleTheme()">
+              <i class="fa-solid fa-moon text-xl"></i>
+              <p>Dark Mode</p>
+            </div>
+        </div>
+
+        
+        <div id="countries" class="p-6">
+        <div class="lg:flex p-6 justify-between">
+            <div class="flex" style="margin-bottom: 6px;">
+                <i class="fa-solid fa-magnifying-glass absolute rounded-md dark:text-white" style="left: 55px; top: 150px;"></i>
+                <input type="text" placeholder="Search for a country" id="search" class="shadow-md bg-white dark:bg-gray-800 px-8 py-2 outline-none">
+            </div>
+
+            <select name="" id="region" class="shadow-md bg-white px-8 py-2 dark:text-gray-400 dark:bg-gray-800 outline-none">
+              <option value="">Filter by region</option>
+                <option value="" id="region-list"></option>
+            </select>
+        </div>
+      <div id="country-display" class="grid grid-cols-1 gap-12 lg:grid-cols-4 md:grid-cols-3">
+       
+      </div>
+    </div>
+  </section>
+
+  
+  <script src="./script.js"></script>
+</body>
+</html>

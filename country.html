@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country</title>
+
+     <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+   <script>
+    tailwind.config = {
+      darkMode: 'class',
+    };
+  </script>
+</head>
+<body class="bg-gray-50 text-black dark:bg-gray-900 dark:text-white transition-colors duration-300" style="place-items: center;">
+
+    <div class="flex justify-between items-center p-8 w-full shadow-md bg-white dark:bg-gray-800">
+          <h2 class="text-lg font-semibold">Where in the world?</h2>
+          <div class="flex items-center gap-2 cursor-pointer" onclick="toggleTheme()">
+              <i class="fa-solid fa-moon text-xl"></i>
+              <p>Dark Mode</p>
+            </div>
+        </div>
+     
+    <div id="selected-country" class="" style="margin-top: 20px; place-items: center;">
+        
+
+    </div>
+
+    <script src="./country.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
