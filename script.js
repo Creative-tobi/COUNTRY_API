@@ -59,7 +59,21 @@ async function fetchData() {
   } catch (error) {
     console.log(error);
   }
+
+
+  // function search(countries) {
+  //   const input = document.getElementById("search").value.toLowerCase();
+  //   const result = countries.filter((country) =>
+  //     country.name.toLowerCase().includes(input)
+  //   );
+
+  //           display.innerHTML = result;
+  // }
+
+
 }
+
+
 fetchData();
 
 const root = document.documentElement;

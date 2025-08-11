@@ -24,8 +24,8 @@ if (country) {
 
                   <div>
                   <p class="font-normal">Top Level Domain: <span class="text-grey-100 font-light">${country.topLevelDomain}</span></p>
-                  <p class="font-normal">Currencies: <span class="text-grey-100 font-light">${country.currencies.name}</span></p>
-                  <p class="font-normal">Languages: <span class="text-grey-100 font-light">${country.languagesl}</span></p>
+                  <p class="font-normal">Currencies: <span class="text-grey-100 font-light">${country.currencies[0].name}</span></p>
+                  <p class="font-normal">Languages: <span class="text-grey-100 font-light">${country.languages[0].name}</span></p>
                   </div>
                 </div>
 
